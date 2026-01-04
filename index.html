@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saloni Tomar | AI & Data Science Student</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --card: #12182b;
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+      --accent: #7c7cff;
+    }
+
+    body.light {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #111827;
+      --muted: #4b5563;
+      --accent: #2563eb;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      scroll-behavior: smooth;
+    }
+
+    a { text-decoration: none; color: var(--accent); }
+
+    header {
+      position: fixed; top: 0; width: 100%; z-index: 1000;
+      background: rgba(0,0,0,0.6); backdrop-filter: blur(10px);
+    }
+
+    nav {
+      max-width: 1100px; margin: auto;
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 1rem;
+    }
+
+    nav h2 { color: var(--accent); }
+
+    nav ul {
+      list-style: none; display: flex; gap: 1.5rem;
+    }
+
+    nav ul li a { color: var(--text); font-weight: 500; }
+
+    .toggle {
+      cursor: pointer; font-size: 1.2rem;
+    }
+
+    section {
+      max-width: 1100px; margin: auto; padding: 6rem 1rem;
+      animation: fadeUp 1s ease;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .hero {
+      min-height: 100vh; display: flex; flex-direction: column;
+      justify-content: center; text-align: center;
+    }
+
+    .hero h1 { font-size: 3rem; }
+    .hero span { color: var(--accent); }
+
+    .hero p { color: var(--muted); margin: 1rem 0 2rem; }
+
+    .btn {
+      display: inline-block; padding: 0.8rem 1.6rem;
+      border-radius: 30px; background: var(--accent);
+      color: white; font-weight: 600; transition: 0.3s;
+    }
+
+    .btn:hover { transform: scale(1.05); }
+
+    .cards {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: var(--card); padding: 1.5rem; border-radius: 16px;
+      transition: 0.3s;
+    }
+
+    .card:hover { transform: translateY(-8px); box-shadow: 0 20px 40px rgba(0,0,0,0.3); }
+
+    h2 { margin-bottom: 2rem; text-align: center; }
+
+    .skills span {
+      display: inline-block; margin: 0.3rem;
+      padding: 0.4rem 0.9rem; border-radius: 20px;
+      background: rgba(124,124,255,0.15);
+    }
+
+    footer {
+      text-align: center; padding: 2rem; color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <h2>Saloni Tomar</h2>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="toggle" onclick="toggleMode()"><i class="fas fa-moon"></i></div>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Hi, I'm <span>Saloni Tomar</span></h1>
+  <h3>AI & Data Science Student</h3>
+  <p>Passionate about Machine Learning, Full Stack Development, and building intelligent solutions.</p>
+  <a href="resume.pdf" class="btn" download>Download Resume</a>
+</section>
+
+<section id="about">
+  <h2>About Me</h2>
+  <div class="card">
+    <p>
+      Ambitious undergraduate in Artificial Intelligence & Data Science at CGC Landran. Strong in problem solving, leadership, and communication with hands-on experience in AI-powered applications.
+    </p>
+    <p><b>Location:</b> Ambala, Haryana</p>
+    <p><b>Email:</b> tomarsaloni115@gmail.com | <b>Phone:</b> 9760539531</p>
+  </div>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>B.Tech – AI & Data Science</h3>
+      <p>CGC Landran (2024–2028)</p>
+      <p>CGPA: 9.1</p>
+    </div>
+    <div class="card">
+      <h3>Intermediate (CBSE)</h3>
+      <p>SS Little Angels Convent, Ambala</p>
+      <p>83.4%</p>
+    </div>
+    <div class="card">
+      <h3>Matriculation (CBSE)</h3>
+      <p>93.2%</p>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="card skills">
+    <span>Python</span><span>C</span><span>C++</span><span>Machine Learning</span>
+    <span>MongoDB</span><span>MySQL</span><span>Web Development</span>
+    <span>Linux</span><span>AWS</span>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Healthcare Full Stack System</h3>
+      <p>Complete healthcare management web application.</p>
+      <a href="https://github.com/salony512/fullstack-healthcare-project" target="_blank">GitHub</a>
+    </div>
+    <div class="card">
+      <h3>Dog Breed Classification</h3>
+      <p>CNN-based image classification system.</p>
+      <a href="https://github.com/salony512/Dog-Breed-Classification" target="_blank">GitHub</a>
+    </div>
+    <div class="card">
+      <h3>AI Virtual Assistant</h3>
+      <p>Action-oriented assistant for visually impaired people.</p>
+      <a href="https://github.com/salony512/virtual-assistant-visually-impaired-people" target="_blank">GitHub</a>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Me</h2>
+  <div class="card">
+    <form action="https://formsubmit.co/tomarsaloni115@gmail.com" method="POST">
+      <input type="text" name="name" placeholder="Your Name" required><br><br>
+      <input type="email" name="email" placeholder="Your Email" required><br><br>
+      <textarea name="message" placeholder="Your Message" required></textarea><br><br>
+      <button class="btn">Send</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  © 2026 Saloni Tomar | AI & Data Science Portfolio
+</footer>
+
+<script>
+  function toggleMode() {
+    document.body.classList.toggle('light');
+  }
+</script>
+
+</body>
+</html>
